@@ -12,4 +12,3 @@ A graph-based application developed for **CSC301: Data Structures and Algorithms
 - **OOP Principles**: Interface-driven design and abstract class hierarchies.
 - **Advanced Features**: Implementation of a course recommendation engine based on completed progress.
 
-*Note: Source code is private for academic integrity.*
