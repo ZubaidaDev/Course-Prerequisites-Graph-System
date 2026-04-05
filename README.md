@@ -6,6 +6,8 @@ A graph-based console application developed for **CSC301: Data Structures and Al
 - **Directed Graph (DAG)**: Models courses as nodes and prerequisites as directed edges.
 - **Topological Sorting (Kahn’s Algorithm)**: Generates a valid chronological order for taking courses based on dependencies.
 - **Cycle Detection (DFS)**: Detects circular dependencies that make a course plan impossible.
+- **Course Recommendation Logic**: Determines the next eligible courses by validating completed coursework against prerequisite dependencies.
+- **Prerequisite Traversal**: Retrieves all direct and indirect prerequisites using iterative DFS over dependency paths.
 
 ## 📋 Requirements
 - **Java 22** (`javac` / `java`)
