@@ -1,6 +1,6 @@
 # Course Prerequisites System (Java)
 
-A graph-based console application developed for **CSC301: Data Structures and Algorithms** at **Abu Dhabi University** to model course prerequisites and help validate/plan course sequences.
+A graph-based console application that models course prerequisites and helps validate and plan course sequences.
 
 ## 🧠 Core Logic & Algorithms
 - **Directed Graph (DAG)**: Models courses as nodes and prerequisites as directed edges.
@@ -31,6 +31,3 @@ java -cp out CoursePrerequisitesApp
 
 ## Usage
 This is an **interactive console menu** program. Run it, then follow the on-screen prompts and enter the requested numbers/text in the terminal.
-
-## ⚠️ Notes
-- This repository is shared publicly as a portfolio/class-project reference. If you’re currently taking a similar course, please follow your course’s academic integrity policy.
